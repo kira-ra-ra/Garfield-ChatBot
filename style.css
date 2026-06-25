@@ -1,0 +1,121 @@
+*{
+    box-sizing: border-box;
+   margin:0 ;
+   padding:0 ;
+}
+body{
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+    padding: 40px 20px;
+}
+h1{
+    text-align: center;
+    color: #ce721d;
+    margin-bottom: 30px;
+    letter-spacing: 2px;
+    font-size: 50px;
+}
+.layout{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px; max-width: 1000px;
+    margin: 0 auto;
+}
+.card{
+    background-color: #f0d8a7;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(255, 128, 0, 0.877);
+    width: 300px;
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card img{
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+.card h2{
+    color: #502905;
+    margin-bottom: 10px;
+    font-size: 24px;
+}
+#mood-display{
+    font-size: 20px;
+    margin-bottom: 20px;
+    border: 5px solid #8e4808;
+    padding: 10px;
+    background-color:#f0d8a7;
+}
+.btn-mood{
+    background-color: #ce721d;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+.chat-section{
+    margin-top: 30px;
+    background-color: #f0d8a7;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: 12px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(255, 128, 0, 0.877);
+}
+.chat-window{
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 10px;
+    overflow-y: auto;
+    height: 350px;
+    flex-direction: column;
+    display: flex;
+    gap: 10px;
+}
+.chat-input-area{
+    display: flex;
+    gap: 40px;
+
+}
+.chat-input{
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 20px;
+} 
+.btn-send{
+    background-color: #ce721d;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+.user-message{
+    background-color: #ce1d1d;
+    color: white;
+    align-self: flex-end;
+    padding: 10px 15px;
+    border-radius: 20px 20px 0 20px;
+    max-width: 70%;
+}
+.g-message{
+    background-color: #ce721d;
+    color: white;
+    align-self: flex-start;
+    padding: 10px 15px;
+    border-radius: 20px 20px 20px 0;
+    max-width: 70%;
+}

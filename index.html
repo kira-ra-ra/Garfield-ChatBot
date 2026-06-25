@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>картка</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>🐱 Garfield ChatBot</h1>
+    <div class="layout">
+      <div class="card">
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-zvyi9YkT5AYPCzpk2tUEB6dri89LEKFpVA&s"
+          alt="Гарфілд"
+        />
+        <h2>Гарфілд</h2>
+        <div id="mood-display">😴 Хочу спати...</div>
+        <button class="btn-mood" id="btn-mood">🎲 Змінити настрій</button>
+      </div>
+      <div class="chat-section">
+        <div class="chat-window" id="chat-window"></div>
+        <div class="hints"></div>
+        <div class="chat-input-area">
+          <input
+            class="chat-input"
+            id="chat-input"
+            type="text"
+            placeholder="Напиши щось..."
+          />
+          <button class="btn-send" id="btn-send">➤</button>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
